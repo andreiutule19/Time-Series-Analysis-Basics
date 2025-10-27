@@ -1,4 +1,4 @@
-# Time Series Analysis — Humidity in New Delhi
+# Time Series Analysis Basics — Humidity in New Delhi
 
 This repository contains two Jupyter notebooks that explore and model humidity time series data for New Delhi:
 
